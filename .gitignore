@@ -1,0 +1,7 @@
+node_modules/
+dist/
+public/bundle.js
+public/bundle.js.map
+public/csr-bundle.js
+public/csr-bundle.js.map
+public/ssg.html
